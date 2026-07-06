@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+cryptography
+pillow
+numpy
+pyjwt
+passlib[bcrypt]
+python-multipart
+sqlalchemy
+python-jose[cryptography]
